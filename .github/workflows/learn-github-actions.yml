@@ -1,0 +1,16 @@
+
+name: Hello world action
+
+on:
+    push
+
+jobs:
+    hello-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: print hello
+              run : |
+                echo "Hello, world!"
+
+
+         

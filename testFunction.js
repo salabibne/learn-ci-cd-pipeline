@@ -1,4 +1,5 @@
-function test(id){
-        return "Hello World"
-
+function sayHello(){
+    console.log("Hello World!");
 }
+
+sayHello();
